@@ -1,6 +1,6 @@
 terraform {
-	backend "gcs" {
-		bucket = var.bucket
-		prefix = "dguptmod"
-	}
+  backend "gcs" {
+    bucket = var.bucket
+    prefix = "dguptmod"
+  }
 }
